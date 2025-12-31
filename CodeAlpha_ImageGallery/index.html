@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">Image Gallery</h1>
+
+<div class="gallery">
+   
+    <img src="image/images (1).jpg" onclick="openLightbox(0)">
+    <img src="image/images (2).jpg" onclick="openLightbox(1)">
+    <img src="image/images (3).jpg" onclick="openLightbox(2)">
+  
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <img id="lightbox-img">
+    <div class="controls">
+        <button onclick="prev()">⏮</button>
+        <button onclick="next()">⏭</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
